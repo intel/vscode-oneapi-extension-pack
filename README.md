@@ -17,13 +17,6 @@ including the Intel® VTune™ Profiler, Intel® Advisor and makes it easier to
 configure oneAPI projects for build, run, and debug in Visual Studio Code* (VS
 Code).
 
-* [Code Sample Browser for Intel Software Developer Tools](https://github.com/intel/vscode-sample-browser)
-
-The Sample Browser extension helps you discover and create oneAPI projects
-that illustrate how to implement algorithms and applications with the oneAPI
-collection of compilers, libraries and tools. Samples are written in C/C++,
-Fortran and Python.
-
 ## License
 This extension is released under the MIT License.
 
